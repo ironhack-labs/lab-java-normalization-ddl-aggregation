@@ -137,7 +137,9 @@ FROM bookings b
          JOIN customers c ON b.customer_id = c.customer_id
          JOIN flights f ON b.flight_id = f.flight_id
          JOIN aircrafts a ON b.aircraft_id = a.aircraft_id
-WHERE c.status = 'GOLD'
+WHERE c.status = 'Gold'
 GROUP BY a.aircraft_name
 ORDER BY total_bookings DESC
     LIMIT 1;
+
+
