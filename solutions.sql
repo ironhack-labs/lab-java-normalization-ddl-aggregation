@@ -18,9 +18,9 @@ CREATE TABLE IF NOT EXISTS posts (
 );
 
 INSERT INTO authors (name) VALUES
-('Yusif Xankisiyev'),
-('Test Name1'),
-('Test Name2');
+('Maria Charlotte'),
+('Juan Perez'),
+('Gemma Alcocer');
 
 INSERT INTO posts (title, word_count, views, author_id) VALUES
 ('Best Paint Colors', 814, 14, 1),
@@ -62,7 +62,7 @@ CREATE TABLE IF NOT EXISTS bookings (
 );
 
 INSERT INTO customers (name, status, total_mileage) VALUES
-('Yusif Xankisiyev', 'VIP', 115235),
+('Agustine Riviera', 'Silver', 115235),
 ('Alaina Sepulvida', 'None', 6008),
 ('Tom Jones', 'Gold', 205767),
 ('Sam Rio', 'None', 2653),
